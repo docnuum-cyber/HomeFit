@@ -1,0 +1,577 @@
+[
+ {
+  "id": "quad_stretch",
+  "nameRu": "Растяжка квадрицепса стоя",
+  "nameEn": "Standing quad stretch",
+  "descriptionRu": "Держась за опору, подтяните пятку к ягодице. Ошибки: прогиб поясницы, колено в сторону.",
+  "descriptionEn": "Holding a support, draw your heel toward your glute. Mistakes: arching, knee drifting out.",
+  "primary": [
+   "quads",
+   "rectus_femoris"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "ham_stretch",
+  "nameRu": "Растяжка задней поверхности бедра",
+  "nameEn": "Hamstring stretch",
+  "descriptionRu": "Поставьте пятку вперёд и наклонитесь с прямой спиной. Ошибки: округление спины, рывки.",
+  "descriptionEn": "Set one heel forward and hinge with a flat back. Mistakes: rounding, bouncing.",
+  "primary": [
+   "hamstrings",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "hip_flexor",
+  "nameRu": "Растяжка сгибателей бедра",
+  "nameEn": "Hip flexor stretch",
+  "descriptionRu": "Стоя на одном колене, подайте таз вперёд. Ошибки: прогиб поясницы, слишком глубокий выпад.",
+  "descriptionEn": "Half-kneeling, shift your hips forward. Mistakes: arching, lunging too deep.",
+  "primary": [
+   "iliopsoas",
+   "rectus_femoris"
+  ],
+  "secondary": [
+   "tfl"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "adductor_rock",
+  "nameRu": "Растяжка приводящих",
+  "nameEn": "Adductor rock-back",
+  "descriptionRu": "На четвереньках отставьте ногу в сторону и отводите таз назад. Ошибки: округление спины, боль в паху.",
+  "descriptionEn": "On all fours with one leg out, rock your hips back. Mistakes: rounding, pushing into groin pain.",
+  "primary": [
+   "adductor_magnus",
+   "adductor_longus"
+  ],
+  "secondary": [
+   "gracilis",
+   "pectineus"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "figure_four",
+  "nameRu": "Растяжка ягодиц «четвёрка»",
+  "nameEn": "Figure-four stretch",
+  "descriptionRu": "Лёжа, положите щиколотку на колено и притяните бедро. Ошибки: подъём таза, напряжённая шея.",
+  "descriptionEn": "Lying down, cross ankle over knee and pull the thigh in. Mistakes: hips lifting, tense neck.",
+  "primary": [
+   "glute_max",
+   "glute_med"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "calf_stretch",
+  "nameRu": "Растяжка икр у стены",
+  "nameEn": "Wall calf stretch",
+  "descriptionRu": "Отставьте ногу назад и прижмите пятку к полу. Ошибки: отрыв пятки, разворот стопы.",
+  "descriptionEn": "Step one foot back and press the heel down. Mistakes: heel lifting, foot turned out.",
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "child_pose",
+  "nameRu": "Поза ребёнка",
+  "nameEn": "Child's pose",
+  "descriptionRu": "Сядьте на пятки, вытяните руки вперёд и дышите. Ошибки: задержка дыхания, усилие через боль.",
+  "descriptionEn": "Sit back on your heels, reach forward and breathe. Mistakes: holding breath, forcing it.",
+  "primary": [
+   "lats",
+   "erectors"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "cat_cow",
+  "nameRu": "Кошка-корова",
+  "nameEn": "Cat-cow",
+  "descriptionRu": "На четвереньках плавно округляйте и прогибайте спину. Ошибки: резкие движения, запрокидывание головы.",
+  "descriptionEn": "On all fours, gently round and arch your spine. Mistakes: jerking, throwing the head back.",
+  "primary": [
+   "erectors"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "thoracic_rot",
+  "nameRu": "Ротация грудного отдела",
+  "nameEn": "Thoracic rotation",
+  "descriptionRu": "Лёжа на боку, раскрывайте верхнюю руку в другую сторону. Ошибки: отрыв коленей, форсирование.",
+  "descriptionEn": "Lying on your side, open the top arm across. Mistakes: knees lifting, forcing.",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "pecs",
+   "rhomboids"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "cobra",
+  "nameRu": "Мягкая «кобра»",
+  "nameEn": "Gentle cobra",
+  "descriptionRu": "Лёжа на животе, приподнимите грудь на предплечьях. Ошибки: зажим поясницы, плечи к ушам.",
+  "descriptionEn": "Face down, lift your chest on your forearms. Mistakes: pinching the back, shrugging.",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "iliopsoas"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "ql_stretch",
+  "nameRu": "Боковой наклон стоя",
+  "nameEn": "Standing side reach",
+  "descriptionRu": "Поднимите руку и мягко наклонитесь в сторону. Ошибки: наклон вперёд, пружинящие движения.",
+  "descriptionEn": "Raise one arm and lean gently sideways. Mistakes: leaning forward, bouncing.",
+  "primary": [
+   "ql"
+  ],
+  "secondary": [
+   "lats",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "doorway",
+  "nameRu": "Растяжка груди в проёме",
+  "nameEn": "Doorway chest stretch",
+  "descriptionRu": "Упритесь предплечьем в косяк и слегка разверните корпус. Ошибки: боль в плече, прогиб.",
+  "descriptionEn": "Place your forearm on a door frame and turn away gently. Mistakes: shoulder pain, arching.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delt"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "cross_shoulder",
+  "nameRu": "Растяжка плеча поперёк груди",
+  "nameEn": "Cross-body shoulder stretch",
+  "descriptionRu": "Прижмите прямую руку к груди другой рукой. Ошибки: подъём плеча, давление на локоть.",
+  "descriptionEn": "Draw one arm across your chest with the other. Mistakes: shrugging, pressing the elbow.",
+  "primary": [
+   "rear_delt"
+  ],
+  "secondary": [
+   "teres_major"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "tri_stretch",
+  "nameRu": "Растяжка трицепса",
+  "nameEn": "Overhead triceps stretch",
+  "descriptionRu": "Заведите руку за голову и мягко надавите на локоть. Ошибки: наклон головы, прогиб.",
+  "descriptionEn": "Reach behind your head and gently press the elbow. Mistakes: head pushed down, arching.",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "lats"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "biceps_stretch",
+  "nameRu": "Растяжка бицепса у стены",
+  "nameEn": "Wall biceps stretch",
+  "descriptionRu": "Ладонь на стене позади, мягко отвернитесь. Ошибки: резкий поворот, поднятое плечо.",
+  "descriptionEn": "Palm on the wall behind you, turn gently away. Mistakes: turning sharply, shrugging.",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "front_delt"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "arm_circles",
+  "nameRu": "Круги руками",
+  "nameEn": "Arm circles",
+  "descriptionRu": "Вращайте прямыми руками, постепенно увеличивая круг. Ошибки: рывки, прогиб поясницы.",
+  "descriptionEn": "Circle your arms, gradually widening. Mistakes: jerking, arching.",
+  "primary": [
+   "front_delt",
+   "rear_delt"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "hip_circles",
+  "nameRu": "Круги тазом",
+  "nameEn": "Hip circles",
+  "descriptionRu": "Медленно вращайте тазом в обе стороны. Ошибки: движение только коленями, спешка.",
+  "descriptionEn": "Circle your hips slowly both ways. Mistakes: moving only the knees, rushing.",
+  "primary": [
+   "glute_med"
+  ],
+  "secondary": [
+   "iliopsoas"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "neck_flex",
+  "nameRu": "Наклон головы вперёд",
+  "nameEn": "Neck flexion stretch",
+  "descriptionRu": "Мягко опустите подбородок к груди и вернитесь. Ошибки: давление руками, рывки. При боли или головокружении прекратите.",
+  "descriptionEn": "Gently lower your chin to your chest and return. Mistakes: pulling with hands, jerking. Stop if you feel pain or dizziness.",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "neck_side",
+  "nameRu": "Боковой наклон шеи",
+  "nameEn": "Neck side stretch",
+  "descriptionRu": "Наклоните ухо к плечу, плечи опущены. Ошибки: подъём плеча, давление руками. При боли или головокружении прекратите.",
+  "descriptionEn": "Tilt your ear toward your shoulder, shoulders down. Mistakes: shrugging, pulling. Stop if you feel pain or dizziness.",
+  "primary": [
+   "scalene_med",
+   "scm"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "neck_rot",
+  "nameRu": "Повороты головы",
+  "nameEn": "Neck rotation",
+  "descriptionRu": "Медленно поворачивайте голову вправо и влево в удобной амплитуде. Ошибки: резкость, вращение по кругу. При боли или головокружении прекратите.",
+  "descriptionEn": "Slowly turn your head left and right within comfort. Mistakes: moving fast, full circles. Stop if you feel pain or dizziness.",
+  "primary": [
+   "scm"
+  ],
+  "secondary": [
+   "scalene_med"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "chin_tuck",
+  "nameRu": "Втягивание подбородка",
+  "nameEn": "Chin tuck",
+  "descriptionRu": "Отведите голову назад, не наклоняя её. Ошибки: наклон головы вниз, зажатые челюсти. При боли или головокружении прекратите.",
+  "descriptionEn": "Draw your head straight back without tipping it. Mistakes: nodding, clenched jaw. Stop if you feel pain or dizziness.",
+  "primary": [
+   "sternohyoid",
+   "sternothyroid"
+  ],
+  "secondary": [
+   "omohyoid"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "neck_iso_front",
+  "nameRu": "Изометрия шеи вперёд",
+  "nameEn": "Front neck isometric",
+  "descriptionRu": "Мягко давите лбом в ладонь, голова неподвижна. Ошибки: сильное давление, задержка дыхания. При боли или головокружении прекратите.",
+  "descriptionEn": "Press your forehead gently into your palm without moving. Mistakes: pushing hard, holding breath. Stop if you feel pain or dizziness.",
+  "primary": [
+   "scm"
+  ],
+  "secondary": [
+   "sternohyoid",
+   "sternothyroid"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "neck_iso_side",
+  "nameRu": "Изометрия шеи вбок",
+  "nameEn": "Side neck isometric",
+  "descriptionRu": "Мягко давите виском в ладонь по очереди с каждой стороны. Ошибки: наклон головы, сильное усилие. При боли или головокружении прекратите.",
+  "descriptionEn": "Press your temple gently into your palm, each side. Mistakes: tilting, too much force. Stop if you feel pain or dizziness.",
+  "primary": [
+   "scalene_med"
+  ],
+  "secondary": [
+   "scm"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "tongue_press",
+  "nameRu": "Нажим языком в нёбо",
+  "nameEn": "Tongue-to-palate hold",
+  "descriptionRu": "Прижмите язык к нёбу и мягко втяните подбородок. Ошибки: сжатые зубы, задержка дыхания. При боли или головокружении прекратите.",
+  "descriptionEn": "Press your tongue to the roof of your mouth and tuck the chin gently. Mistakes: clenching teeth, holding breath. Stop if you feel pain or dizziness.",
+  "primary": [
+   "omohyoid",
+   "sternohyoid"
+  ],
+  "secondary": [
+   "sternothyroid"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "id": "squat",
+  "nameRu": "Приседания",
+  "nameEn": "Bodyweight squat",
+  "descriptionRu": "Отведите таз назад и опуститесь, сохраняя спину нейтральной. Вставайте, отталкиваясь всей стопой. Ошибки: отрыв пяток, колени заваливаются внутрь.",
+  "descriptionEn": "Sit your hips back and lower with a neutral spine. Drive up through the whole foot. Mistakes: heels lifting, knees caving in.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "adductor_magnus",
+   "erectors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "pushup",
+  "nameRu": "Отжимания",
+  "nameEn": "Push-up",
+  "descriptionRu": "Держите тело прямой линией, опускайте грудь к полу и выжимайте себя вверх. Ошибки: провисающая поясница, локти в стороны под 90°.",
+  "descriptionEn": "Keep your body in one line, lower your chest to the floor and press up. Mistakes: sagging hips, elbows flared to 90°.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delt",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "glute_bridge",
+  "nameRu": "Ягодичный мост",
+  "nameEn": "Glute bridge",
+  "descriptionRu": "Лёжа на спине, поднимите таз, сжимая ягодицы, и плавно опустите. Ошибки: прогиб в пояснице, толчок носками.",
+  "descriptionEn": "Lying on your back, lift your hips by squeezing your glutes, then lower slowly. Mistakes: arching the lower back, pushing through the toes.",
+  "primary": [
+   "glute_max"
+  ],
+  "secondary": [
+   "hamstrings",
+   "erectors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "db_curl",
+  "nameRu": "Сгибания с гантелями",
+  "nameEn": "Dumbbell curl",
+  "descriptionRu": "Прижмите локти к корпусу и согните руки, медленно опустите. Ошибки: раскачивание корпуса, увод локтей вперёд.",
+  "descriptionEn": "Keep your elbows at your sides, curl up and lower slowly. Mistakes: swinging the torso, elbows drifting forward.",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "pullup",
+  "nameRu": "Подтягивания",
+  "nameEn": "Pull-up",
+  "descriptionRu": "Из виса сведите лопатки и тянитесь грудью к перекладине. Ошибки: рывки ногами, неполная амплитуда.",
+  "descriptionEn": "From a hang, set your shoulder blades and pull your chest to the bar. Mistakes: kicking, partial range of motion.",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "teres_major",
+   "rhomboids"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "bird_dog",
+  "nameRu": "Птица-собака",
+  "nameEn": "Bird dog",
+  "descriptionRu": "На четвереньках вытяните противоположные руку и ногу, задержитесь и вернитесь. Ошибки: разворот таза, прогиб поясницы.",
+  "descriptionEn": "On all fours, extend the opposite arm and leg, pause and return. Mistakes: rotating the hips, arching the back.",
+  "primary": [
+   "erectors"
+  ],
+  "secondary": [
+   "glute_max",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "heart_safe"
+  ]
+ }
+]

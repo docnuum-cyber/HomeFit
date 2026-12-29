@@ -1,0 +1,528 @@
+[
+ {
+  "id": "db_goblet_squat",
+  "nameRu": "Кубковый присед",
+  "nameEn": "Goblet squat",
+  "descriptionRu": "Держите гантель у груди и приседайте между бёдер. Вставайте через всю стопу. Ошибки: отрыв пяток, округление спины.",
+  "descriptionEn": "Hold a dumbbell at your chest and squat between your hips. Stand through the whole foot. Mistakes: heels lifting, rounding the back.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "adductor_magnus",
+   "abs"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "db_rdl",
+  "nameRu": "Румынская тяга с гантелями",
+  "nameEn": "Dumbbell Romanian deadlift",
+  "descriptionRu": "Слегка согнув колени, отведите таз назад, ведя гантели вдоль ног. Вернитесь усилием ягодиц. Ошибки: округлая спина, гантели далеко от ног.",
+  "descriptionEn": "With soft knees, push your hips back, keeping the weights close. Return using your glutes. Mistakes: rounded back, weights drifting away.",
+  "primary": [
+   "hamstrings",
+   "glute_max"
+  ],
+  "secondary": [
+   "erectors"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_lunge",
+  "nameRu": "Выпады с гантелями",
+  "nameEn": "Dumbbell lunge",
+  "descriptionRu": "С гантелями в руках шагните вперёд и опуститесь. Оттолкнитесь и вернитесь. Ошибки: колено внутрь, короткий шаг.",
+  "descriptionEn": "Holding dumbbells, step forward and lower. Push back to the start. Mistakes: knee caving in, step too short.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "db_split_squat_bg",
+  "nameRu": "Болгарские приседания",
+  "nameEn": "Bulgarian split squat",
+  "descriptionRu": "Поставьте заднюю стопу на скамью и опускайтесь на передней ноге. Ошибки: стойка слишком близко, колено внутрь.",
+  "descriptionEn": "Rest the rear foot on a bench and lower on the front leg. Mistakes: standing too close, knee caving in.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "adductor_magnus",
+   "glute_med"
+  ],
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "db_step_up",
+  "nameRu": "Зашагивания на скамью",
+  "nameEn": "Dumbbell step-up",
+  "descriptionRu": "Поставьте стопу целиком на устойчивую скамью и поднимитесь. Спуститесь плавно. Ошибки: толчок нижней ногой, неустойчивая опора.",
+  "descriptionEn": "Place your whole foot on a stable bench and step up. Lower under control. Mistakes: pushing off the bottom leg, unstable support.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "glute_med"
+  ],
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "db_hip_thrust",
+  "nameRu": "Ягодичный мост с гантелью",
+  "nameEn": "Dumbbell hip thrust",
+  "descriptionRu": "Положите гантель на таз и поднимайте бёдра, сжимая ягодицы. Ошибки: прогиб поясницы, толчок носками.",
+  "descriptionEn": "Rest a dumbbell on your hips and lift, squeezing your glutes. Mistakes: arching the back, pushing through toes.",
+  "primary": [
+   "glute_max"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "db_calf_raise",
+  "nameRu": "Подъёмы на носки с гантелями",
+  "nameEn": "Dumbbell calf raise",
+  "descriptionRu": "С гантелями поднимитесь на носки и плавно опуститесь. Ошибки: пружинящие рывки, малая амплитуда.",
+  "descriptionEn": "Holding dumbbells, rise onto your toes and lower slowly. Mistakes: bouncing, short range.",
+  "primary": [
+   "gastrocnemius"
+  ],
+  "secondary": [
+   "soleus"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "db_floor_press",
+  "nameRu": "Жим гантелей с пола",
+  "nameEn": "Dumbbell floor press",
+  "descriptionRu": "Лёжа на полу, выжмите гантели вверх и опускайте до касания локтями пола. Ошибки: локти под 90°, удар локтями о пол.",
+  "descriptionEn": "Lying on the floor, press up and lower until your elbows touch down. Mistakes: elbows flared to 90°, banging elbows.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delt"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "db_bench_press",
+  "nameRu": "Жим гантелей лёжа",
+  "nameEn": "Dumbbell bench press",
+  "descriptionRu": "Лёжа на скамье, выжимайте гантели над грудью. Опускайте подконтрольно. Ошибки: отрыв таза, слишком глубокое опускание.",
+  "descriptionEn": "On a bench, press the dumbbells above your chest and lower under control. Mistakes: hips lifting, lowering too deep.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delt"
+  ],
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "db_fly",
+  "nameRu": "Разведения гантелей лёжа",
+  "nameEn": "Dumbbell fly",
+  "descriptionRu": "Лёжа на скамье, разведите слегка согнутые руки и сведите над грудью. Ошибки: прямые локти, чрезмерный вес.",
+  "descriptionEn": "On a bench, open your slightly bent arms and bring them together above the chest. Mistakes: locked elbows, too much weight.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delt"
+  ],
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "db_row",
+  "nameRu": "Тяга гантели в наклоне",
+  "nameEn": "One-arm dumbbell row",
+  "descriptionRu": "Опираясь на скамью, тяните гантель к поясу, отводя локоть назад. Ошибки: разворот корпуса, рывки.",
+  "descriptionEn": "Braced on a bench, pull the dumbbell to your hip, driving the elbow back. Mistakes: twisting, jerking.",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "rhomboids",
+   "biceps",
+   "teres_major"
+  ],
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "db_pullover",
+  "nameRu": "Пуловер с гантелью",
+  "nameEn": "Dumbbell pullover",
+  "descriptionRu": "Лёжа на скамье, опустите гантель за голову и верните над грудью. Ошибки: прогиб поясницы, сильное сгибание локтей.",
+  "descriptionEn": "On a bench, lower the dumbbell behind your head and bring it back over the chest. Mistakes: arching the back, over-bending elbows.",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "pecs",
+   "triceps",
+   "teres_major"
+  ],
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_shrug",
+  "nameRu": "Шраги с гантелями",
+  "nameEn": "Dumbbell shrug",
+  "descriptionRu": "Поднимите плечи к ушам, задержитесь и опустите. Ошибки: вращение плечами, наклон головы вперёд.",
+  "descriptionEn": "Raise your shoulders toward your ears, pause and lower. Mistakes: rolling the shoulders, head jutting forward.",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_press",
+  "nameRu": "Жим гантелей стоя",
+  "nameEn": "Dumbbell shoulder press",
+  "descriptionRu": "Напрягите пресс и выжмите гантели от плеч вверх. Ошибки: прогиб поясницы, толчок ногами.",
+  "descriptionEn": "Brace your abs and press the dumbbells from your shoulders overhead. Mistakes: arching the back, using the legs.",
+  "primary": [
+   "front_delt"
+  ],
+  "secondary": [
+   "triceps",
+   "traps"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_lateral_raise",
+  "nameRu": "Махи гантелями в стороны",
+  "nameEn": "Lateral raise",
+  "descriptionRu": "Поднимайте слегка согнутые руки в стороны до уровня плеч. Ошибки: рывки корпусом, подъём плеч.",
+  "descriptionEn": "Raise slightly bent arms to the sides up to shoulder height. Mistakes: swinging, shrugging.",
+  "primary": [
+   "front_delt"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "db_rear_fly",
+  "nameRu": "Разведения в наклоне",
+  "nameEn": "Rear delt fly",
+  "descriptionRu": "Наклонитесь с прямой спиной и разведите руки в стороны. Ошибки: округлая спина, махи по инерции.",
+  "descriptionEn": "Hinge with a flat back and open your arms to the sides. Mistakes: rounded back, swinging.",
+  "primary": [
+   "rear_delt"
+  ],
+  "secondary": [
+   "rhomboids",
+   "traps"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_hammer_curl",
+  "nameRu": "Молотковые сгибания",
+  "nameEn": "Hammer curl",
+  "descriptionRu": "Ладони смотрят друг на друга. Сгибайте руки, не двигая локти. Ошибки: раскачивание, локти вперёд.",
+  "descriptionEn": "With palms facing each other, curl without moving your elbows. Mistakes: swinging, elbows drifting.",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "db_triceps_ext",
+  "nameRu": "Французский жим из-за головы",
+  "nameEn": "Overhead triceps extension",
+  "descriptionRu": "Держите гантель двумя руками над головой, опустите за голову и разогните локти. Ошибки: локти в стороны, прогиб поясницы.",
+  "descriptionEn": "Hold one dumbbell overhead with both hands, lower behind your head and extend. Mistakes: elbows flaring, arching the back.",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_kickback",
+  "nameRu": "Разгибания руки в наклоне",
+  "nameEn": "Triceps kickback",
+  "descriptionRu": "В наклоне прижмите плечо к корпусу и разогните локоть назад. Ошибки: махи всей рукой, округлая спина.",
+  "descriptionEn": "Hinged over, keep your upper arm still and extend the elbow back. Mistakes: swinging the whole arm, rounded back.",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_side_bend",
+  "nameRu": "Наклоны в сторону с гантелью",
+  "nameEn": "Dumbbell side bend",
+  "descriptionRu": "С гантелью в одной руке наклонитесь в её сторону и вернитесь. Ошибки: наклон вперёд, рывки.",
+  "descriptionEn": "Holding one dumbbell, bend toward that side and return. Mistakes: leaning forward, jerking.",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "ql"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "db_farmer_walk",
+  "nameRu": "Прогулка фермера",
+  "nameEn": "Farmer's carry",
+  "descriptionRu": "Возьмите тяжёлые гантели и идите короткими шагами с ровной спиной. Ошибки: сутулость, раскачивание.",
+  "descriptionEn": "Hold heavy dumbbells and walk with short steps and a tall spine. Mistakes: slouching, swaying.",
+  "primary": [
+   "traps",
+   "abs"
+  ],
+  "secondary": [
+   "ql",
+   "obliques",
+   "glute_med"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_thruster",
+  "nameRu": "Трастеры с гантелями",
+  "nameEn": "Dumbbell thruster",
+  "descriptionRu": "Присядьте с гантелями у плеч и, вставая, выжмите их вверх. Ошибки: колени внутрь, прогиб поясницы.",
+  "descriptionEn": "Squat with dumbbells at your shoulders and press them as you stand. Mistakes: knees caving in, arching the back.",
+  "primary": [
+   "quads",
+   "front_delt"
+  ],
+  "secondary": [
+   "glute_max",
+   "triceps"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "explosive"
+  ]
+ }
+]

@@ -1,0 +1,481 @@
+[
+ {
+  "id": "bb_squat",
+  "nameRu": "Приседания со штангой",
+  "nameEn": "Barbell back squat",
+  "descriptionRu": "Положите гриф на верх спины и приседайте с напряжённым корпусом. Вставайте через всю стопу. Ошибки: округление спины, колени внутрь. Без стоек берите только лёгкий вес, который уверенно поднимаете и возвращаете сами.",
+  "descriptionEn": "Rest the bar on your upper back and squat with a braced torso. Stand through the whole foot. Mistakes: rounding the back, knees caving in. Without a rack, use only a light weight you can safely get into position and put down.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "adductor_magnus",
+   "erectors"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound"
+  ]
+ },
+ {
+  "id": "bb_front_squat",
+  "nameRu": "Фронтальный присед",
+  "nameEn": "Front squat",
+  "descriptionRu": "Держите гриф на передних дельтах, локти высоко, приседайте вертикально. Ошибки: опущенные локти, наклон корпуса. Без стоек берите только лёгкий вес, который уверенно поднимаете и возвращаете сами.",
+  "descriptionEn": "Hold the bar on your front delts with elbows high and squat upright. Mistakes: elbows dropping, leaning forward. Without a rack, use only a light weight you can safely get into position and put down.",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glute_max",
+   "abs"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound"
+  ]
+ },
+ {
+  "id": "bb_deadlift",
+  "nameRu": "Становая тяга",
+  "nameEn": "Deadlift",
+  "descriptionRu": "Гриф над серединой стопы, спина нейтральна. Вставайте, ведя штангу вдоль ног. Ошибки: округлая поясница, рывок с пола.",
+  "descriptionEn": "Bar over mid-foot, spine neutral. Stand up keeping the bar close to your legs. Mistakes: rounded lower back, jerking off the floor.",
+  "primary": [
+   "glute_max",
+   "hamstrings"
+  ],
+  "secondary": [
+   "erectors",
+   "traps",
+   "lats"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound"
+  ]
+ },
+ {
+  "id": "bb_rdl",
+  "nameRu": "Румынская тяга со штангой",
+  "nameEn": "Barbell Romanian deadlift",
+  "descriptionRu": "Отводите таз назад с мягкими коленями, гриф скользит у бёдер. Ошибки: округление спины, гриф далеко от тела.",
+  "descriptionEn": "Push your hips back with soft knees, keeping the bar against your thighs. Mistakes: rounding the back, bar drifting away.",
+  "primary": [
+   "hamstrings",
+   "glute_max"
+  ],
+  "secondary": [
+   "erectors"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "bb_hip_thrust",
+  "nameRu": "Ягодичный мост со штангой",
+  "nameEn": "Barbell hip thrust",
+  "descriptionRu": "Опираясь лопатками на скамью, поднимайте таз с грифом на бёдрах. Ошибки: переразгибание поясницы, стопы слишком далеко.",
+  "descriptionEn": "With shoulder blades on a bench, drive your hips up with the bar across them. Mistakes: over-arching, feet too far away.",
+  "primary": [
+   "glute_max"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "bb_bench",
+  "nameRu": "Жим штанги лёжа",
+  "nameEn": "Barbell bench press",
+  "descriptionRu": "Сведите лопатки, опустите гриф к груди и выжмите. Работайте со страхующим. Ошибки: отбив от груди, отрыв таза. Без стоек берите только лёгкий вес, который уверенно поднимаете и возвращаете сами.",
+  "descriptionEn": "Set your shoulder blades, lower to the chest and press. Use a spotter. Mistakes: bouncing off the chest, hips lifting. Without a rack, use only a light weight you can safely get into position and put down.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delt"
+  ],
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "bb_row",
+  "nameRu": "Тяга штанги в наклоне",
+  "nameEn": "Barbell row",
+  "descriptionRu": "Наклонитесь с прямой спиной и тяните гриф к низу живота. Ошибки: рывки корпусом, округлая спина.",
+  "descriptionEn": "Hinge with a flat back and pull the bar to your lower stomach. Mistakes: using momentum, rounded back.",
+  "primary": [
+   "lats",
+   "rhomboids"
+  ],
+  "secondary": [
+   "biceps",
+   "erectors",
+   "rear_delt"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "bb_press",
+  "nameRu": "Армейский жим",
+  "nameEn": "Overhead press",
+  "descriptionRu": "Напрягите корпус и выжмите гриф над головой по прямой. Ошибки: прогиб поясницы, гриф уходит вперёд.",
+  "descriptionEn": "Brace and press the bar overhead in a straight line. Mistakes: arching the back, bar drifting forward.",
+  "primary": [
+   "front_delt"
+  ],
+  "secondary": [
+   "triceps",
+   "traps"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "bb_curl",
+  "nameRu": "Сгибания со штангой",
+  "nameEn": "Barbell curl",
+  "descriptionRu": "Локти у корпуса, согните руки и медленно опустите. Ошибки: раскачивание, локти вперёд.",
+  "descriptionEn": "Keep elbows at your sides, curl up and lower slowly. Mistakes: swinging, elbows drifting.",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "bb_skullcrusher",
+  "nameRu": "Французский жим лёжа",
+  "nameEn": "Lying triceps extension",
+  "descriptionRu": "Лёжа на скамье, сгибайте только локти, опуская гриф ко лбу. Ошибки: разведение локтей, тяжёлый вес.",
+  "descriptionEn": "On a bench, bend only your elbows, lowering the bar toward your forehead. Mistakes: elbows flaring, too heavy.",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "bb_shrug",
+  "nameRu": "Шраги со штангой",
+  "nameEn": "Barbell shrug",
+  "descriptionRu": "Поднимите плечи вверх, задержитесь и опустите. Ошибки: вращение плечами, сгибание рук.",
+  "descriptionEn": "Shrug straight up, pause and lower. Mistakes: rolling shoulders, bending the arms.",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "bb_lunge",
+  "nameRu": "Выпады со штангой",
+  "nameEn": "Barbell lunge",
+  "descriptionRu": "Со штангой на спине шагните назад и опуститесь. Ошибки: потеря равновесия, колено внутрь.",
+  "descriptionEn": "With the bar on your back, step back and lower. Mistakes: losing balance, knee caving in.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductor_magnus"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound"
+  ]
+ },
+ {
+  "id": "bb_calf",
+  "nameRu": "Подъёмы на носки со штангой",
+  "nameEn": "Barbell calf raise",
+  "descriptionRu": "Со штангой на спине поднимитесь на носки и плавно опуститесь. Ошибки: пружинящие рывки, согнутые колени.",
+  "descriptionEn": "With the bar on your back, rise onto your toes and lower smoothly. Mistakes: bouncing, bending the knees.",
+  "primary": [
+   "gastrocnemius"
+  ],
+  "secondary": [
+   "soleus"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "kb_swing",
+  "nameRu": "Мах гирей",
+  "nameEn": "Kettlebell swing",
+  "descriptionRu": "Отведите таз назад и резко разогните бёдра, гиря летит до уровня груди. Ошибки: приседание вместо наклона, подъём руками.",
+  "descriptionEn": "Hinge and snap your hips forward so the bell floats to chest height. Mistakes: squatting it, lifting with the arms.",
+  "primary": [
+   "glute_max",
+   "hamstrings"
+  ],
+  "secondary": [
+   "erectors",
+   "abs"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 2,
+  "type": "CARDIO",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe",
+   "explosive"
+  ]
+ },
+ {
+  "id": "kb_goblet",
+  "nameRu": "Присед с гирей у груди",
+  "nameEn": "Kettlebell goblet squat",
+  "descriptionRu": "Держите гирю за дужку у груди и приседайте между бёдер. Ошибки: отрыв пяток, сутулость.",
+  "descriptionEn": "Hold the bell by the horns at your chest and squat between your hips. Mistakes: heels lifting, slouching.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "adductor_magnus",
+   "abs"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "kb_deadlift",
+  "nameRu": "Тяга гири",
+  "nameEn": "Kettlebell deadlift",
+  "descriptionRu": "Гиря между стопами. Наклонитесь тазом назад и встаньте с прямой спиной. Ошибки: округлая спина, тяга руками.",
+  "descriptionEn": "With the bell between your feet, hinge down and stand with a flat back. Mistakes: rounded back, pulling with arms.",
+  "primary": [
+   "glute_max"
+  ],
+  "secondary": [
+   "hamstrings",
+   "erectors"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "kb_clean_press",
+  "nameRu": "Взятие и жим гири",
+  "nameEn": "Kettlebell clean and press",
+  "descriptionRu": "Поднимите гирю на предплечье у груди и выжмите над головой. Ошибки: удар по предплечью, прогиб поясницы.",
+  "descriptionEn": "Clean the bell to the rack position and press it overhead. Mistakes: bell slamming the forearm, arching.",
+  "primary": [
+   "front_delt",
+   "glute_max"
+  ],
+  "secondary": [
+   "triceps",
+   "traps",
+   "abs"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "explosive"
+  ]
+ },
+ {
+  "id": "kb_row",
+  "nameRu": "Тяга гири в наклоне",
+  "nameEn": "Kettlebell row",
+  "descriptionRu": "В наклоне тяните гирю к поясу без разворота корпуса. Ошибки: рывки, округлая спина.",
+  "descriptionEn": "Hinged over, pull the bell to your hip without twisting. Mistakes: jerking, rounded back.",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "rhomboids",
+   "biceps"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "kb_halo",
+  "nameRu": "Круги гирей вокруг головы",
+  "nameEn": "Kettlebell halo",
+  "descriptionRu": "Медленно ведите гирю вокруг головы, держа корпус неподвижным. Ошибки: прогиб поясницы, слишком тяжёлая гиря.",
+  "descriptionEn": "Circle the bell slowly around your head, torso still. Mistakes: arching the back, bell too heavy.",
+  "primary": [
+   "front_delt"
+  ],
+  "secondary": [
+   "traps",
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 1,
+  "type": "MOBILITY",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "kb_tgu",
+  "nameRu": "Турецкий подъём",
+  "nameEn": "Turkish get-up",
+  "descriptionRu": "Из положения лёжа поэтапно встаньте, удерживая гирю на прямой руке. Ошибки: спешка, согнутый локоть.",
+  "descriptionEn": "Rise from lying to standing in steps with the bell locked overhead. Mistakes: rushing, bent elbow.",
+  "primary": [
+   "abs",
+   "front_delt"
+  ],
+  "secondary": [
+   "glute_med",
+   "obliques",
+   "triceps"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound"
+  ]
+ }
+]

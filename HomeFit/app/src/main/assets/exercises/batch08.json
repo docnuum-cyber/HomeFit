@@ -1,0 +1,633 @@
+[
+ {
+  "id": "band_hip_flex",
+  "nameRu": "Сгибание бедра с резинкой",
+  "nameEn": "Band hip flexion",
+  "descriptionRu": "С резинкой вокруг стоп поднимите колено вперёд. Ошибки: отклонение корпуса, рывки.",
+  "descriptionEn": "With a band around your feet, drive one knee forward. Mistakes: leaning back, jerking.",
+  "primary": [
+   "pectineus",
+   "iliopsoas"
+  ],
+  "secondary": [
+   "adductor_longus"
+  ],
+  "equipment": [
+   "bands"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "towel_squeeze",
+  "nameRu": "Сведение ног с полотенцем",
+  "nameEn": "Towel adductor squeeze",
+  "descriptionRu": "Лёжа с согнутыми коленями, сжимайте свёрнутое полотенце. Ошибки: задержка дыхания, прогиб поясницы.",
+  "descriptionEn": "Lying with bent knees, squeeze a rolled towel. Mistakes: holding breath, arching.",
+  "primary": [
+   "gracilis",
+   "adductor_longus"
+  ],
+  "secondary": [
+   "pectineus"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "adductor_raise",
+  "nameRu": "Подъём нижней ноги лёжа",
+  "nameEn": "Side-lying adduction",
+  "descriptionRu": "Лёжа на боку, поднимайте прямую нижнюю ногу. Ошибки: разворот таза, махи.",
+  "descriptionEn": "On your side, raise the straight bottom leg. Mistakes: rolling the hips, swinging.",
+  "primary": [
+   "gracilis",
+   "adductor_magnus"
+  ],
+  "secondary": [
+   "pectineus"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "tfl_raise",
+  "nameRu": "Подъём ноги вперёд-в сторону",
+  "nameEn": "Diagonal leg raise",
+  "descriptionRu": "Лёжа на боку, поднимайте ногу чуть вперёд с носком внутрь. Ошибки: разворот таза, инерция.",
+  "descriptionEn": "On your side, lift the leg slightly forward, toes turned in. Mistakes: rolling back, momentum.",
+  "primary": [
+   "tfl"
+  ],
+  "secondary": [
+   "glute_med"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "straight_pulldown",
+  "nameRu": "Тяга резинки прямыми руками",
+  "nameEn": "Straight-arm band pulldown",
+  "descriptionRu": "Из высокого крепления ведите прямые руки к бёдрам. Ошибки: сгибание локтей, прогиб.",
+  "descriptionEn": "From a high anchor, sweep straight arms to your thighs. Mistakes: bending elbows, arching.",
+  "primary": [
+   "teres_major",
+   "lats"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "equipment": [
+   "bands"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "wide_pushup",
+  "nameRu": "Широкие отжимания",
+  "nameEn": "Wide push-up",
+  "descriptionRu": "Поставьте ладони шире плеч и отжимайтесь всем корпусом. Ошибки: провисание таза, локти под 90°.",
+  "descriptionEn": "Hands wider than shoulders, press with a straight body. Mistakes: hips sagging, elbows at 90°.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delt",
+   "triceps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "incline_pushup",
+  "nameRu": "Отжимания от скамьи",
+  "nameEn": "Incline push-up",
+  "descriptionRu": "Ладони на скамье, опустите грудь и выжмите. Ошибки: таз отстаёт, неустойчивая опора.",
+  "descriptionEn": "Hands on a bench, lower your chest and press. Mistakes: hips lagging, unstable support.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delt"
+  ],
+  "equipment": [
+   "bench"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "decline_pushup",
+  "nameRu": "Отжимания ногами на скамье",
+  "nameEn": "Decline push-up",
+  "descriptionRu": "Стопы на скамье, отжимайтесь прямым корпусом. Ошибки: прогиб поясницы, голова вниз.",
+  "descriptionEn": "Feet on a bench, press with a rigid body. Mistakes: arching, dropping the head.",
+  "primary": [
+   "pecs",
+   "front_delt"
+  ],
+  "secondary": [
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "bench"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "archer_pushup",
+  "nameRu": "Отжимания лучника",
+  "nameEn": "Archer push-up",
+  "descriptionRu": "Опускайтесь к одной руке, вторая почти прямая. Ошибки: разворот таза, резкость.",
+  "descriptionEn": "Lower toward one hand, the other arm nearly straight. Mistakes: rotating hips, dropping fast.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delt"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "sumo_squat",
+  "nameRu": "Присед сумо",
+  "nameEn": "Sumo squat",
+  "descriptionRu": "Широкая стойка, носки наружу, приседайте вертикально. Ошибки: колени внутрь, наклон корпуса.",
+  "descriptionEn": "Wide stance, toes out, squat straight down. Mistakes: knees caving in, leaning.",
+  "primary": [
+   "adductor_magnus",
+   "glute_max"
+  ],
+  "secondary": [
+   "quads",
+   "gracilis"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "pulse_squat",
+  "nameRu": "Пульсирующие приседания",
+  "nameEn": "Pulse squat",
+  "descriptionRu": "Внизу приседа делайте небольшие подъёмы. Ошибки: отрыв пяток, округление спины.",
+  "descriptionEn": "Make small pulses at the bottom of a squat. Mistakes: heels lifting, rounding.",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glute_max"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "curtsy_lunge",
+  "nameRu": "Выпад «реверанс»",
+  "nameEn": "Curtsy lunge",
+  "descriptionRu": "Шагните назад по диагонали и опуститесь. Ошибки: скручивание колена, наклон.",
+  "descriptionEn": "Step back diagonally and lower. Mistakes: twisting the knee, leaning.",
+  "primary": [
+   "glute_med",
+   "glute_max"
+  ],
+  "secondary": [
+   "quads",
+   "adductor_longus"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "donkey_kick",
+  "nameRu": "Отведение ноги на четвереньках",
+  "nameEn": "Donkey kick",
+  "descriptionRu": "Поднимайте согнутую ногу назад и вверх. Ошибки: прогиб поясницы, разворот таза.",
+  "descriptionEn": "Kick the bent leg back and up. Mistakes: arching, opening the hips.",
+  "primary": [
+   "glute_max"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "fire_hydrant",
+  "nameRu": "Отведение бедра в сторону на четвереньках",
+  "nameEn": "Fire hydrant",
+  "descriptionRu": "Поднимите согнутую ногу в сторону. Ошибки: завал корпуса, махи.",
+  "descriptionEn": "Lift the bent leg out to the side. Mistakes: shifting the torso, swinging.",
+  "primary": [
+   "glute_med"
+  ],
+  "secondary": [
+   "tfl"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "single_calf",
+  "nameRu": "Подъём на носок одной ноги",
+  "nameEn": "Single-leg calf raise",
+  "descriptionRu": "Держась за опору, поднимайтесь на одном носке. Ошибки: сгибание колена, рывки.",
+  "descriptionEn": "Holding a support, rise on one foot. Mistakes: bending the knee, bouncing.",
+  "primary": [
+   "gastrocnemius"
+  ],
+  "secondary": [
+   "soleus"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "seated_calf",
+  "nameRu": "Подъёмы на носки сидя",
+  "nameEn": "Seated calf raise",
+  "descriptionRu": "Сидя, поднимайте пятки как можно выше. Ошибки: малая амплитуда, спешка.",
+  "descriptionEn": "Sitting, raise your heels as high as possible. Mistakes: short range, rushing.",
+  "primary": [
+   "soleus"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "hollow_hold",
+  "nameRu": "Лодочка на спине",
+  "nameEn": "Hollow hold",
+  "descriptionRu": "Прижмите поясницу, приподнимите плечи и ноги. Ошибки: отрыв поясницы, задержка дыхания.",
+  "descriptionEn": "Press the lower back down, lift shoulders and legs. Mistakes: back lifting, holding breath.",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "iliopsoas"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "bicycle",
+  "nameRu": "Велосипед",
+  "nameEn": "Bicycle crunch",
+  "descriptionRu": "Тяните локоть к противоположному колену. Ошибки: тяга за шею, спешка.",
+  "descriptionEn": "Bring elbow toward the opposite knee. Mistakes: pulling the neck, rushing.",
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "iliopsoas"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "heel_touch",
+  "nameRu": "Касания пяток",
+  "nameEn": "Heel touches",
+  "descriptionRu": "Лёжа, поочерёдно тянитесь рукой к пятке. Ошибки: напряжение шеи, рывки.",
+  "descriptionEn": "Lying down, reach to each heel in turn. Mistakes: straining the neck, jerking.",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "reverse_crunch",
+  "nameRu": "Обратные скручивания",
+  "nameEn": "Reverse crunch",
+  "descriptionRu": "Подкрутите таз и подтяните колени к груди. Ошибки: махи ногами, инерция.",
+  "descriptionEn": "Curl your pelvis and bring knees to chest. Mistakes: swinging legs, momentum.",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "high_knees",
+  "nameRu": "Бег с высоким подниманием колен",
+  "nameEn": "High knees",
+  "descriptionRu": "Бегите на месте, поднимая колени до пояса. Ошибки: отклонение назад, тяжёлое приземление.",
+  "descriptionEn": "Run in place, knees to waist height. Mistakes: leaning back, heavy landing.",
+  "primary": [
+   "iliopsoas",
+   "quads"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "CARDIO",
+  "bodyweight": true,
+  "tags": [
+   "explosive",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "butt_kicks",
+  "nameRu": "Бег с захлёстом голени",
+  "nameEn": "Butt kicks",
+  "descriptionRu": "Бегите на месте, касаясь пятками ягодиц. Ошибки: наклон вперёд, жёсткие стопы.",
+  "descriptionEn": "Run in place, heels toward glutes. Mistakes: leaning forward, stiff feet.",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "CARDIO",
+  "bodyweight": true,
+  "tags": [
+   "back_safe",
+   "shoulder_safe",
+   "explosive"
+  ]
+ },
+ {
+  "id": "skater",
+  "nameRu": "Прыжки конькобежца",
+  "nameEn": "Skater hops",
+  "descriptionRu": "Прыгайте из стороны в сторону на одну ногу. Ошибки: колено внутрь, потеря равновесия.",
+  "descriptionEn": "Leap side to side, landing on one foot. Mistakes: knee caving in, losing balance.",
+  "primary": [
+   "glute_med",
+   "quads"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "CARDIO",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "explosive",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "shadow_box",
+  "nameRu": "Бой с тенью",
+  "nameEn": "Shadow boxing",
+  "descriptionRu": "В стойке наносите лёгкие удары, двигаясь на носках. Ошибки: выпрямление локтей рывком, задержка дыхания.",
+  "descriptionEn": "In a stance, throw light punches while staying on your toes. Mistakes: snapping elbows, holding breath.",
+  "primary": [
+   "front_delt"
+  ],
+  "secondary": [
+   "triceps",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "CARDIO",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "db_arnold",
+  "nameRu": "Жим Арнольда",
+  "nameEn": "Arnold press",
+  "descriptionRu": "Выжимайте гантели, разворачивая ладони вперёд. Ошибки: прогиб поясницы, рывки.",
+  "descriptionEn": "Press while rotating your palms forward. Mistakes: arching, jerking.",
+  "primary": [
+   "front_delt"
+  ],
+  "secondary": [
+   "triceps",
+   "traps"
+  ],
+  "equipment": [
+   "dumbbells"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "db_concentration",
+  "nameRu": "Концентрированные сгибания",
+  "nameEn": "Concentration curl",
+  "descriptionRu": "Сидя, уприте локоть в бедро и согните руку. Ошибки: помощь корпусом, неполная амплитуда.",
+  "descriptionEn": "Seated, brace your elbow on your thigh and curl. Mistakes: using the torso, partial range.",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ }
+]

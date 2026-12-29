@@ -1,0 +1,466 @@
+[
+ {
+  "id": "rope_basic",
+  "nameRu": "Прыжки на скакалке",
+  "nameEn": "Basic rope skipping",
+  "descriptionRu": "Прыгайте невысоко на носках, вращая скакалку кистями. Ошибки: высокие прыжки, вращение всей рукой.",
+  "descriptionEn": "Make small hops on your toes, turning the rope with your wrists. Mistakes: jumping too high, swinging whole arms.",
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "equipment": [
+   "jump_rope"
+  ],
+  "difficulty": 1,
+  "type": "CARDIO",
+  "bodyweight": false,
+  "tags": [
+   "back_safe"
+  ]
+ },
+ {
+  "id": "rope_alt",
+  "nameRu": "Скакалка со сменой ног",
+  "nameEn": "Alternate-foot skipping",
+  "descriptionRu": "Переступайте с ноги на ногу в ровном ритме. Ошибки: тяжёлое приземление, сутулость.",
+  "descriptionEn": "Switch feet in a steady rhythm. Mistakes: landing heavily, slouching.",
+  "primary": [
+   "gastrocnemius"
+  ],
+  "secondary": [
+   "soleus",
+   "iliopsoas"
+  ],
+  "equipment": [
+   "jump_rope"
+  ],
+  "difficulty": 2,
+  "type": "CARDIO",
+  "bodyweight": false,
+  "tags": [
+   "back_safe"
+  ]
+ },
+ {
+  "id": "rope_double",
+  "nameRu": "Двойные прыжки",
+  "nameEn": "Double unders",
+  "descriptionRu": "Прыгните чуть выше и дважды проведите скакалку под ногами. Ошибки: сгибание ног назад, широкие махи.",
+  "descriptionEn": "Jump slightly higher and pass the rope under twice. Mistakes: donkey kicks, wide arm circles.",
+  "primary": [
+   "gastrocnemius"
+  ],
+  "secondary": [
+   "soleus",
+   "front_delt",
+   "abs"
+  ],
+  "equipment": [
+   "jump_rope"
+  ],
+  "difficulty": 3,
+  "type": "CARDIO",
+  "bodyweight": false,
+  "tags": [
+   "explosive"
+  ]
+ },
+ {
+  "id": "ball_crunch",
+  "nameRu": "Скручивания на фитболе",
+  "nameEn": "Stability ball crunch",
+  "descriptionRu": "Поясница на мяче, приподнимите грудь силой пресса. Ошибки: тяга за шею, неустойчивые стопы.",
+  "descriptionEn": "With your lower back on the ball, curl your chest up. Mistakes: pulling the neck, unstable feet.",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "equipment": [
+   "fitball"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "ball_curl",
+  "nameRu": "Сгибания ног на фитболе",
+  "nameEn": "Stability ball hamstring curl",
+  "descriptionRu": "Пятки на мяче, поднимите таз и подкатите мяч к себе. Ошибки: опускание таза, рывки.",
+  "descriptionEn": "Heels on the ball, lift your hips and roll it toward you. Mistakes: hips dropping, jerking.",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glute_max"
+  ],
+  "equipment": [
+   "fitball"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "ball_pike",
+  "nameRu": "Складка на фитболе",
+  "nameEn": "Stability ball pike",
+  "descriptionRu": "Из планки с голенями на мяче поднимите таз вверх. Ошибки: провисание поясницы, спешка.",
+  "descriptionEn": "From a plank with shins on the ball, lift your hips high. Mistakes: sagging, rushing.",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "front_delt",
+   "iliopsoas"
+  ],
+  "equipment": [
+   "fitball"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "ball_back_ext",
+  "nameRu": "Разгибания спины на фитболе",
+  "nameEn": "Stability ball back extension",
+  "descriptionRu": "Животом на мяче поднимите грудь до прямой линии с ногами. Ошибки: переразгибание, рывки.",
+  "descriptionEn": "Lying over the ball, raise your chest until in line with your legs. Mistakes: over-extending, jerking.",
+  "primary": [
+   "erectors"
+  ],
+  "secondary": [
+   "glute_max"
+  ],
+  "equipment": [
+   "fitball"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "step_basic",
+  "nameRu": "Степ-шаги",
+  "nameEn": "Basic step",
+  "descriptionRu": "Поднимайтесь и спускайтесь, ставя стопу целиком на платформу. Ошибки: пятка свисает, взгляд только вниз.",
+  "descriptionEn": "Step up and down, placing your whole foot on the platform. Mistakes: heel hanging off, staring down.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "equipment": [
+   "step"
+  ],
+  "difficulty": 1,
+  "type": "CARDIO",
+  "bodyweight": false,
+  "tags": [
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "step_knee",
+  "nameRu": "Степ с подъёмом колена",
+  "nameEn": "Step knee lift",
+  "descriptionRu": "Встаньте на платформу и поднимите свободное колено. Ошибки: колено опорной ноги внутрь, наклон.",
+  "descriptionEn": "Step up and lift the free knee. Mistakes: support knee caving in, leaning.",
+  "primary": [
+   "quads",
+   "iliopsoas"
+  ],
+  "secondary": [
+   "glute_med"
+  ],
+  "equipment": [
+   "step"
+  ],
+  "difficulty": 2,
+  "type": "CARDIO",
+  "bodyweight": false,
+  "tags": [
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "rollout_knees",
+  "nameRu": "Ролик с колен",
+  "nameEn": "Kneeling ab wheel rollout",
+  "descriptionRu": "С колен прокатите ролик вперёд, держа пресс напряжённым, и вернитесь. Ошибки: прогиб поясницы, слишком дальний выкат.",
+  "descriptionEn": "From your knees, roll forward with braced abs and return. Mistakes: arching the back, rolling too far.",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "lats",
+   "obliques"
+  ],
+  "equipment": [
+   "ab_wheel"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": []
+ },
+ {
+  "id": "rollout_short",
+  "nameRu": "Короткий выкат ролика",
+  "nameEn": "Partial ab wheel rollout",
+  "descriptionRu": "Прокатите ролик на небольшую амплитуду и вернитесь. Ошибки: движение тазом назад, прогиб.",
+  "descriptionEn": "Roll out only a short distance and return. Mistakes: sitting back, arching.",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "lats"
+  ],
+  "equipment": [
+   "ab_wheel"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "mb_slam",
+  "nameRu": "Удары медболом в пол",
+  "nameEn": "Medicine ball slam",
+  "descriptionRu": "Поднимите мяч над головой и с силой бросьте в пол. Ошибки: округлая спина при подъёме, отскок в лицо.",
+  "descriptionEn": "Raise the ball overhead and slam it down hard. Mistakes: rounding to pick up, rebound to face.",
+  "primary": [
+   "abs",
+   "lats"
+  ],
+  "secondary": [
+   "front_delt",
+   "glute_max"
+  ],
+  "equipment": [
+   "med_ball"
+  ],
+  "difficulty": 2,
+  "type": "CARDIO",
+  "bodyweight": false,
+  "tags": [
+   "explosive"
+  ]
+ },
+ {
+  "id": "mb_twist",
+  "nameRu": "Повороты с медболом",
+  "nameEn": "Medicine ball twist",
+  "descriptionRu": "Стоя, поворачивайте корпус с мячом из стороны в сторону. Ошибки: разворот одних рук, скручивание колен.",
+  "descriptionEn": "Standing, rotate your torso with the ball side to side. Mistakes: moving arms only, twisting knees.",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "med_ball"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "mb_throw",
+  "nameRu": "Бросок медбола от груди",
+  "nameEn": "Medicine ball chest pass",
+  "descriptionRu": "Бросьте мяч от груди в прочную стену и поймайте. Ошибки: близко к стене, прямые локти при ловле.",
+  "descriptionEn": "Push the ball into a solid wall from your chest and catch it. Mistakes: standing too close, stiff elbows.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delt"
+  ],
+  "equipment": [
+   "med_ball"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "explosive"
+  ]
+ },
+ {
+  "id": "mb_wallball",
+  "nameRu": "Приседания с броском",
+  "nameEn": "Wall ball",
+  "descriptionRu": "Присядьте с мячом и, вставая, бросьте его в стену вверх. Ошибки: колени внутрь, прогиб при ловле.",
+  "descriptionEn": "Squat with the ball and throw it up the wall as you stand. Mistakes: knees caving in, arching on the catch.",
+  "primary": [
+   "quads",
+   "front_delt"
+  ],
+  "secondary": [
+   "glute_max",
+   "triceps"
+  ],
+  "equipment": [
+   "med_ball"
+  ],
+  "difficulty": 3,
+  "type": "CARDIO",
+  "bodyweight": false,
+  "tags": [
+   "explosive"
+  ]
+ },
+ {
+  "id": "cable_fly",
+  "nameRu": "Сведения в кроссовере",
+  "nameEn": "Cable fly",
+  "descriptionRu": "Слегка согнутыми руками сведите рукояти перед грудью. Ошибки: работа локтями, чрезмерное растяжение.",
+  "descriptionEn": "With slightly bent arms, bring the handles together in front. Mistakes: pressing instead, overstretching.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delt"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "cable_pulldown",
+  "nameRu": "Тяга блока к груди",
+  "nameEn": "Cable pulldown",
+  "descriptionRu": "Из стойки на коленях тяните верхние рукояти к груди, локти вниз. Ошибки: сильное отклонение, рывки.",
+  "descriptionEn": "Kneeling, pull the high handles to your chest with elbows down. Mistakes: leaning far back, jerking.",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "teres_major"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "cable_pushdown",
+  "nameRu": "Разгибания на блоке",
+  "nameEn": "Cable triceps pushdown",
+  "descriptionRu": "Локти у корпуса, разгибайте руки вниз. Ошибки: локти гуляют, навал корпусом.",
+  "descriptionEn": "Keep elbows at your sides and extend your arms down. Mistakes: elbows moving, leaning in.",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "cable_face",
+  "nameRu": "Тяга к лицу",
+  "nameEn": "Cable face pull",
+  "descriptionRu": "Тяните рукояти к лицу, разводя локти в стороны. Ошибки: тяжёлый вес, прогиб поясницы.",
+  "descriptionEn": "Pull the handles toward your face with elbows wide. Mistakes: too heavy, arching.",
+  "primary": [
+   "rear_delt",
+   "traps"
+  ],
+  "secondary": [
+   "rhomboids"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "cable_kickback",
+  "nameRu": "Отведение ноги на блоке",
+  "nameEn": "Cable glute kickback",
+  "descriptionRu": "С манжетой на щиколотке отведите ногу назад. Ошибки: прогиб поясницы, махи.",
+  "descriptionEn": "With an ankle cuff, extend your leg back. Mistakes: arching, swinging.",
+  "primary": [
+   "glute_max"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "shoulder_safe"
+  ]
+ }
+]

@@ -1,0 +1,478 @@
+[
+ {
+  "id": "dead_hang",
+  "nameRu": "Вис на турнике",
+  "nameEn": "Dead hang",
+  "descriptionRu": "Повисните хватом чуть шире плеч, плечи слегка активны. Дышите ровно. Ошибки: полностью расслабленные плечи, раскачивание.",
+  "descriptionEn": "Hang with a grip just wider than your shoulders, keeping them lightly engaged. Mistakes: totally slack shoulders, swinging.",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 1,
+  "type": "STRETCH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "chinup",
+  "nameRu": "Подтягивания обратным хватом",
+  "nameEn": "Chin-up",
+  "descriptionRu": "Ладони к себе, тянитесь грудью к перекладине и медленно опускайтесь. Ошибки: рывки, неполная амплитуда.",
+  "descriptionEn": "With palms facing you, pull your chest to the bar and lower slowly. Mistakes: kipping, partial range.",
+  "primary": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "rhomboids"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "neg_pullup",
+  "nameRu": "Негативные подтягивания",
+  "nameEn": "Negative pull-up",
+  "descriptionRu": "Запрыгните в верхнюю точку и опускайтесь три–пять секунд. Ошибки: падение вниз, плечи к ушам.",
+  "descriptionEn": "Jump to the top and lower for three to five seconds. Mistakes: dropping fast, shrugging.",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "teres_major"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound"
+  ]
+ },
+ {
+  "id": "scap_pull",
+  "nameRu": "Лопаточные подтягивания",
+  "nameEn": "Scapular pull-up",
+  "descriptionRu": "В висе опустите и сведите лопатки, не сгибая локтей. Ошибки: сгибание рук, рывки.",
+  "descriptionEn": "From a hang, pull your shoulder blades down without bending your elbows. Mistakes: bending arms, jerking.",
+  "primary": [
+   "traps",
+   "lats"
+  ],
+  "secondary": [
+   "rhomboids"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "hang_knee_raise",
+  "nameRu": "Подъём коленей в висе",
+  "nameEn": "Hanging knee raise",
+  "descriptionRu": "В висе подтяните колени к груди, подкручивая таз. Ошибки: раскачивание, работа только бёдрами.",
+  "descriptionEn": "Hanging, bring your knees to your chest while tucking the pelvis. Mistakes: swinging, moving only the hips.",
+  "primary": [
+   "abs",
+   "iliopsoas"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "dips",
+  "nameRu": "Отжимания на брусьях",
+  "nameEn": "Parallel bar dip",
+  "descriptionRu": "Опускайтесь до удобной глубины с опущенными плечами и выжимайте вверх. Ошибки: слишком глубоко, плечи к ушам.",
+  "descriptionEn": "Lower to a comfortable depth with shoulders down, then press up. Mistakes: going too deep, shrugging.",
+  "primary": [
+   "triceps",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delt"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 3,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "support_hold",
+  "nameRu": "Упор на брусьях",
+  "nameEn": "Dip bar support hold",
+  "descriptionRu": "Удерживайтесь на прямых руках, плечи опущены. Ошибки: провал в плечах, задержка дыхания.",
+  "descriptionEn": "Hold yourself on straight arms with shoulders pressed down. Mistakes: sinking into shoulders, holding breath.",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "abs",
+   "traps"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "bar_knee_raise",
+  "nameRu": "Подъём коленей в упоре",
+  "nameEn": "Dip bar knee raise",
+  "descriptionRu": "В упоре на брусьях поднимайте колени к груди. Ошибки: раскачивание, поднятые плечи.",
+  "descriptionEn": "Supported on the bars, raise your knees to your chest. Mistakes: swinging, shrugging.",
+  "primary": [
+   "abs",
+   "iliopsoas"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "trx_row",
+  "nameRu": "Тяга в TRX",
+  "nameEn": "TRX row",
+  "descriptionRu": "Отклонитесь с прямым телом и тяните грудь к рукоятям. Ошибки: провисание таза, плечи вперёд.",
+  "descriptionEn": "Lean back with a straight body and pull your chest to the handles. Mistakes: hips sagging, shoulders rounding.",
+  "primary": [
+   "lats",
+   "rhomboids"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delt"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe",
+   "back_safe"
+  ]
+ },
+ {
+  "id": "trx_press",
+  "nameRu": "Отжимания в TRX",
+  "nameEn": "TRX chest press",
+  "descriptionRu": "Опираясь на рукояти, опуститесь грудью между рук и выжмите. Ошибки: прогиб поясницы, неконтролируемые петли.",
+  "descriptionEn": "Lean on the handles, lower your chest between your hands and press. Mistakes: arching, unstable straps.",
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 2,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "trx_y",
+  "nameRu": "Разведения «Y» в TRX",
+  "nameEn": "TRX Y raise",
+  "descriptionRu": "Отклонитесь и поднимите прямые руки буквой Y. Ошибки: сгибание локтей, прогиб поясницы.",
+  "descriptionEn": "Lean back and raise straight arms into a Y. Mistakes: bending elbows, arching.",
+  "primary": [
+   "rear_delt",
+   "traps"
+  ],
+  "secondary": [
+   "rhomboids"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "trx_curl",
+  "nameRu": "Сгибания в TRX",
+  "nameEn": "TRX curl",
+  "descriptionRu": "Локти высоко, подтягивайте себя сгибанием рук. Ошибки: падение локтей, провисание таза.",
+  "descriptionEn": "Keep elbows high and curl your body toward your hands. Mistakes: elbows dropping, hips sagging.",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 2,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "trx_squat",
+  "nameRu": "Приседания с TRX",
+  "nameEn": "TRX assisted squat",
+  "descriptionRu": "Держась за рукояти, приседайте, отводя таз назад. Ошибки: повисание на руках, отрыв пяток.",
+  "descriptionEn": "Holding the handles, sit your hips back into a squat. Mistakes: hanging on arms, heels lifting.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "adductor_magnus"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": true,
+  "tags": [
+   "compound",
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "trx_hamstring",
+  "nameRu": "Сгибания ног в TRX",
+  "nameEn": "TRX hamstring curl",
+  "descriptionRu": "Лёжа, поставьте пятки в петли, поднимите таз и подтяните пятки. Ошибки: опускание таза, рывки.",
+  "descriptionEn": "Lying with heels in the straps, lift your hips and curl your heels in. Mistakes: hips dropping, jerking.",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glute_max",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 3,
+  "type": "ISOLATION",
+  "bodyweight": true,
+  "tags": [
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "band_row",
+  "nameRu": "Тяга резинки сидя",
+  "nameEn": "Seated band row",
+  "descriptionRu": "Сидя, зацепите резинку за стопы и тяните к поясу. Ошибки: округлая спина, плечи к ушам.",
+  "descriptionEn": "Sitting, loop the band around your feet and pull to your waist. Mistakes: rounded back, shrugging.",
+  "primary": [
+   "lats",
+   "rhomboids"
+  ],
+  "secondary": [
+   "biceps"
+  ],
+  "equipment": [
+   "bands"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "band_pull_apart",
+  "nameRu": "Разведение резинки",
+  "nameEn": "Band pull-apart",
+  "descriptionRu": "Растяните резинку перед грудью прямыми руками. Ошибки: прогиб поясницы, подъём плеч.",
+  "descriptionEn": "Stretch the band across your chest with straight arms. Mistakes: arching, shrugging.",
+  "primary": [
+   "rear_delt",
+   "rhomboids"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "equipment": [
+   "bands"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe",
+   "heart_safe"
+  ]
+ },
+ {
+  "id": "band_press",
+  "nameRu": "Жим резинки вверх",
+  "nameEn": "Band overhead press",
+  "descriptionRu": "Наступите на резинку и выжмите руки вверх. Ошибки: прогиб поясницы, потеря натяжения.",
+  "descriptionEn": "Stand on the band and press your hands overhead. Mistakes: arching, losing tension.",
+  "primary": [
+   "front_delt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "equipment": [
+   "bands"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "knee_safe"
+  ]
+ },
+ {
+  "id": "band_squat",
+  "nameRu": "Приседания с резинкой",
+  "nameEn": "Band squat",
+  "descriptionRu": "Встаньте на резинку, держите концы у плеч и приседайте. Ошибки: колени внутрь, округление спины.",
+  "descriptionEn": "Stand on the band, hold the ends at your shoulders and squat. Mistakes: knees caving in, rounding.",
+  "primary": [
+   "quads",
+   "glute_max"
+  ],
+  "secondary": [
+   "adductor_magnus"
+  ],
+  "equipment": [
+   "bands"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "compound",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "band_walk",
+  "nameRu": "Шаги в сторону с резинкой",
+  "nameEn": "Lateral band walk",
+  "descriptionRu": "Резинка вокруг ног, шагайте в сторону в полуприседе. Ошибки: сведение стоп, раскачивание.",
+  "descriptionEn": "With a band around your legs, step sideways in a half squat. Mistakes: feet snapping together, swaying.",
+  "primary": [
+   "glute_med"
+  ],
+  "secondary": [
+   "tfl"
+  ],
+  "equipment": [
+   "bands"
+  ],
+  "difficulty": 1,
+  "type": "ISOLATION",
+  "bodyweight": false,
+  "tags": [
+   "back_safe",
+   "shoulder_safe"
+  ]
+ },
+ {
+  "id": "band_pallof",
+  "nameRu": "Жим Паллофа",
+  "nameEn": "Pallof press",
+  "descriptionRu": "Стоя боком к креплению, выжмите руки от груди, не разворачиваясь. Ошибки: разворот корпуса, задержка дыхания.",
+  "descriptionEn": "Side-on to the anchor, press your hands out without rotating. Mistakes: rotating, holding breath.",
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "glute_med"
+  ],
+  "equipment": [
+   "bands"
+  ],
+  "difficulty": 1,
+  "type": "STRENGTH",
+  "bodyweight": false,
+  "tags": [
+   "knee_safe",
+   "back_safe"
+  ]
+ }
+]
